@@ -1,0 +1,219 @@
+{
+  "escopo": "Simulação local F-07",
+  "versao": 2,
+  "sqlite": "3.53.1",
+  "sha256_copias": {
+    "A": "56f8c61df717b8358da6fd7358c60af7cad8829393cb1a42c810d7e570dd4932",
+    "B": "9c1d41897257115ac8a2948825b2c923ce3b47bb4ad0ad80a9a81e1928fd1a58"
+  },
+  "referencia": [
+    [
+      [
+        "001",
+        "09:45",
+        "EMITIDO"
+      ],
+      [
+        "002",
+        "09:50",
+        "AUTORIZADO"
+      ],
+      [
+        "003",
+        "09:55",
+        "ENTRADA"
+      ],
+      [
+        "004",
+        "10:05",
+        "REVOGADO"
+      ]
+    ],
+    "Acesso restrito"
+  ],
+  "estado": {
+    "rodada": 2,
+    "versao": 5,
+    "fase": "inicial",
+    "cenario": null,
+    "eventos": [
+      [
+        "001",
+        "09:45",
+        "EMITIDO"
+      ],
+      [
+        "002",
+        "09:50",
+        "AUTORIZADO"
+      ],
+      [
+        "003",
+        "09:55",
+        "ENTRADA"
+      ],
+      [
+        "004",
+        "10:05",
+        "REVOGADO"
+      ]
+    ],
+    "aviso": "Acesso restrito",
+    "leitura": "Negar",
+    "esperado": "Negar",
+    "controle": "Validado",
+    "ultimo": null,
+    "auditoria": [
+      {
+        "numero": 5,
+        "rodada": 2,
+        "utc": "2026-12-31T21:53:00.995-03:00",
+        "acao": "Cópias A e B criadas",
+        "fase": "inicial",
+        "cenario": null,
+        "eventos": 4,
+        "aviso": "Acesso restrito",
+        "leitura": "Negar",
+        "teste": null
+      },
+      {
+        "numero": 4,
+        "rodada": 1,
+        "utc": "2026-12-31T21:52:58.032-03:00",
+        "acao": "Cópia B aplicada",
+        "fase": "recuperado",
+        "cenario": "perda",
+        "eventos": 4,
+        "aviso": "Acesso restrito",
+        "leitura": "Negar",
+        "teste": {
+          "copia": "B",
+          "sha256": true,
+          "atual": true,
+          "duracao_us": 297.8,
+          "decisao": "Negar",
+          "registros": 4
+        }
+      },
+      {
+        "numero": 3,
+        "rodada": 1,
+        "utc": "2026-12-31T21:52:55.437-03:00",
+        "acao": "Cópia A bloqueada",
+        "fase": "incidente",
+        "cenario": "perda",
+        "eventos": 3,
+        "aviso": "Acesso restrito",
+        "leitura": "Permitir",
+        "teste": {
+          "copia": "A",
+          "sha256": true,
+          "atual": false,
+          "duracao_us": 545.3,
+          "decisao": "Permitir",
+          "registros": 3
+        }
+      },
+      {
+        "numero": 2,
+        "rodada": 1,
+        "utc": "2026-12-31T21:52:52.702-03:00",
+        "acao": "Último evento ausente",
+        "fase": "incidente",
+        "cenario": "perda",
+        "eventos": 3,
+        "aviso": "Acesso restrito",
+        "leitura": "Permitir",
+        "teste": null
+      },
+      {
+        "numero": 1,
+        "rodada": 1,
+        "utc": "2026-12-31T21:52:23.472-03:00",
+        "acao": "Cópias A e B criadas",
+        "fase": "inicial",
+        "cenario": null,
+        "eventos": 4,
+        "aviso": "Acesso restrito",
+        "leitura": "Negar",
+        "teste": null
+      }
+    ]
+  },
+  "historico": [
+    {
+      "numero": 1,
+      "rodada": 1,
+      "utc": "2026-12-31T21:52:23.472-03:00",
+      "acao": "Cópias A e B criadas",
+      "fase": "inicial",
+      "cenario": null,
+      "eventos": 4,
+      "aviso": "Acesso restrito",
+      "leitura": "Negar",
+      "teste": null
+    },
+    {
+      "numero": 2,
+      "rodada": 1,
+      "utc": "2026-12-31T21:52:52.702-03:00",
+      "acao": "Último evento ausente",
+      "fase": "incidente",
+      "cenario": "perda",
+      "eventos": 3,
+      "aviso": "Acesso restrito",
+      "leitura": "Permitir",
+      "teste": null
+    },
+    {
+      "numero": 3,
+      "rodada": 1,
+      "utc": "2026-12-31T21:52:55.437-03:00",
+      "acao": "Cópia A bloqueada",
+      "fase": "incidente",
+      "cenario": "perda",
+      "eventos": 3,
+      "aviso": "Acesso restrito",
+      "leitura": "Permitir",
+      "teste": {
+        "copia": "A",
+        "sha256": true,
+        "atual": false,
+        "duracao_us": 545.3,
+        "decisao": "Permitir",
+        "registros": 3
+      }
+    },
+    {
+      "numero": 4,
+      "rodada": 1,
+      "utc": "2026-12-31T21:52:58.032-03:00",
+      "acao": "Cópia B aplicada",
+      "fase": "recuperado",
+      "cenario": "perda",
+      "eventos": 4,
+      "aviso": "Acesso restrito",
+      "leitura": "Negar",
+      "teste": {
+        "copia": "B",
+        "sha256": true,
+        "atual": true,
+        "duracao_us": 297.8,
+        "decisao": "Negar",
+        "registros": 4
+      }
+    },
+    {
+      "numero": 5,
+      "rodada": 2,
+      "utc": "2026-12-31T21:53:00.995-03:00",
+      "acao": "Cópias A e B criadas",
+      "fase": "inicial",
+      "cenario": null,
+      "eventos": 4,
+      "aviso": "Acesso restrito",
+      "leitura": "Negar",
+      "teste": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 295">
+<defs>
+ <linearGradient id="a" x2="1" y2="1"><stop stop-color="#aab9bc"/><stop offset=".65" stop-color="#57656e"/><stop offset="1" stop-color="#222e3b"/></linearGradient>
+ <linearGradient id="b" x2=".2" y2="1"><stop stop-color="#546270"/><stop offset="1" stop-color="#1c2732"/></linearGradient>
+ <linearGradient id="c"><stop stop-color="#28343c"/><stop offset="1" stop-color="#121b25"/></linearGradient>
+ <pattern id="g" width="72" height="36" patternUnits="userSpaceOnUse"><path d="M0 18 36 0 72 18 36 36Z" stroke="#597381" stroke-width=".6" fill="none" opacity=".42"/></pattern>
+ <g id="gate" stroke-linejoin="round">
+ <path fill="#050b10" opacity=".7" d="M-25 110 25 135 173 61 123 36Z"/>
+ <path fill="url(#b)" stroke="#697783" d="M0 16 38 35V130L0 111Z"/>
+ <path fill="url(#c)" stroke="#495563" d="M38 35 160 -26V69L38 130Z"/>
+ <path fill="url(#a)" stroke="#a9b7ba" d="M0 16 122 -45 160 -26 38 35Z"/>
+ <path d="M5 18 125 -42 153 -28 33 32Z" fill="#1d2b36"/>
+ <path d="M12 17 37 5 59 16 34 28Z" fill="#0b141d" stroke="#778894"/>
+ <path d="m30 15 6-3 7 3-6 3zM9 48l20 10v3L9 51Z" fill="#b3e2dc"/>
+ <path d="M46 39 154 -15M46 116 154 62" stroke="#556878"/>
+ <path d="M6 89l25 13m-25-9 25 13m-25-9 25 13" stroke="#192935" stroke-width="2"/>
+ </g>
+</defs>
+<path d="M0 120 240 0 470 115V290H0Z" fill="url(#g)"/>
+<path d="M35 254 379 82M89 278 431 107" stroke="#bdd8de" opacity=".4" stroke-dasharray="7 8"/>
+<use href="#gate" x="52" y="91"/>
+<path d="M141 78v87l68 34v-87Z" fill="#9ecbde" fill-opacity=".28" stroke="#bae7ea"/>
+<path d="M155 121l41 21m-41-14 41 21m-41-14 41 21" stroke="#dae8e7" opacity=".45"/>
+<path d="M148 250l24-20 12 2 2-7 27 1-21 14 1-7-10 1z" fill="#94aeb7"/>
+<use href="#gate" x="214" y="149"/>
+<path d="M339 113v-52l44-22h54M94 93 55 67H18" stroke="#98a5aa" fill="none"/>
+<g fill="#cddce3" font-family="monospace" font-size="11" letter-spacing="2"><text x="377" y="33">F-07</text><text x="16" y="61">01</text></g>
+<circle cx="339" cy="113" r="3" fill="#ecf9fc"/>
+</svg>

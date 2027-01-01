@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fênix · Laboratório de recuperação</title>
+<link rel="icon" href="/portico.svg"><link rel="stylesheet" href="/estilo.css">
+<script src="/painel.js" defer></script>
+</head>
+<body>
+<header><nav>
+<div class="marca"><svg viewBox="0 0 52 42" width="45" fill="currentColor" aria-hidden="true"><path d="M0 2l22 10 4 10 4-10L52 2l-9 14-12 6 10-1-15 20-15-20 10 1-12-6zM22 6l4-6 4 6-4 9z"/></svg>FÊNIX</div>
+<span class="tag">SPHUNTER / M32</span>
+<a href="/evidencias.json" download>↓ &nbsp; Exportar evidências</a>
+</nav></header>
+<main>
+<div class="titulo"><div><small>LABORATÓRIO LOCAL &nbsp; / &nbsp; 02</small>
+<h1>O crachá revogado</h1></div><span id="fase" role="status">Conectando…</span></div>
+<div class="grade">
+<section class="cena">
+<div class="id"><span>PORTÃO 01</span><b>10:10 &nbsp;·&nbsp; SIMULAÇÃO</b></div>
+<div class="desenho"><img src="/portico.svg" alt="Catraca de acesso em um portão de demonstração"><div class="luz"></div></div>
+<div class="voz"><small>RESPOSTA DO LEITOR &nbsp; / &nbsp; F-07</small>
+<strong id="leitura">—</strong><p id="motivo"></p></div>
+<div class="linha"><div>Estado correto<b>Negar</b></div><div>Aviso exibido<b id="aviso">—</b></div><div>Controle<b id="controle">—</b></div></div>
+</section>
+<section class="comandos"><div class="top"><h2 id="etapa">Escolha o incidente</h2><button id="reiniciar" class="link">↺ Reiniciar</button></div>
+<p id="instrucao"></p>
+<div id="opcoes"></div>
+<div id="retorno" aria-live="polite"></div>
+<button id="acao" class="acao" disabled>Iniciar simulação</button>
+</section>
+</div>
+<div class="grade inferior">
+<section><div class="top"><h2>Eventos do crachá</h2><small id="contagem"></small></div>
+<table><thead><tr><th>ID</th><th>Hora</th><th>Evento</th><th>Leitor</th></tr></thead><tbody id="eventos"></tbody></table></section>
+<section><div class="top"><h2>Auditoria</h2><small id="rodada"></small></div><ol id="historico"></ol></section>
+</div>
+<footer>FÊNIX &nbsp; / &nbsp; 2.0 <span>Dados fictícios · SQLite em memória · Exporte antes de encerrar</span></footer>
+</main></body></html>

@@ -1,0 +1,85 @@
+FENIX_BEGIN
+Linux 6.12.117+deb13-amd64 x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
+2027-01-01T00:52:55Z
+interfaces:  /sys/class/net/lo
+/bin/awk
+/bin/bash
+/bin/tar
+/bin/sha256sum
+/bin/diff
+/bin/mktemp
+/bin/cp
+/bin/rm
+3bae9da0cbbe94cc1bd5b118d70ab79855e70e79170827c521a4b4282480ef47  fenix.sh
+b9db31b8c432f2f67e1f058a76c3d473ce18560eddb2a4a26295a85530638be3  testes/verificar.sh
+FENIX | Linux 6.12.117+deb13-amd64 | Bash 5.2.37(1)-release | UID 65534
+Referencia independente da restauracao
+id,hora,cracha,evento
+001,09:45,F-07,EMITIDO
+002,09:50,F-07,AUTORIZADO
+003,09:55,F-07,ENTRADA
+004,10:05,F-07,REVOGADO
+
+--- RODADA A ---
+eventos.csv: OK
+tempo_real_s=0.024
+eventos=3 ultimo_id=003
+a051f9e1dcc3757013d8b2c2c9d50c400f14b14e75161c80ece49f6f1cfe8cf6  eventos.csv
+--- restauro-A
++++ referencia
+@@ -2,3 +2,4 @@
+ 001,09:45,F-07,EMITIDO
+ 002,09:50,F-07,AUTORIZADO
+ 003,09:55,F-07,ENTRADA
++004,10:05,F-07,REVOGADO
+diff_rc=1
+copia=A sem_controle=PERMITIR referencia=NEGAR controle=BLOQUEAR_DIVERGENCIA com_controle=NEGAR
+
+--- RODADA B ---
+eventos.csv: OK
+tempo_real_s=0.026
+eventos=4 ultimo_id=004
+62cdaffadf5b9102fad96767962f475d10154e784e88d0c38934acde079f28cf  eventos.csv
+diff_rc=0
+copia=B sem_controle=NEGAR referencia=NEGAR controle=ACEITAR_COPIA com_controle=NEGAR
+
+permissoes_indevidas_sem_controle=1 com_controle=0
+OK 01 | dois manifestos conferem
+OK 02 | contagem sem cabecalho e ultimo ID
+OK 03 | somente A diverge da referencia
+OK 04 | unica diferenca e a revogacao
+OK 05 | A bloqueada apesar do hash valido
+OK 06 | B aceita e cracha negado
+OK 07 | efeito do controle
+OK 08 | tempo nas duas rodadas
+OK 09 | nenhuma autorizacao por padrao
+OK 10 | referencia ausente
+OK 11 | manifesto divergente mesmo com referencia igual
+TOTAL_OK=11
+a6b61592289f3b72492655bf9fbfcc7c5c10ff7c868526ac091716d5cd74fd28  laboratorio.py
+343d9140056424fd0e382cb4b6ecaa2274e222ef9ed9d56955c5294293c25f0c  testes/test_fenix.py
+7c985cebfdcf7be7c4a0529087cf8eb6988ebbf8c73c28f853b2fbb7eefcc463  painel/estilo.css
+3a2819296613b4d91a70317f6da8bafa59685708f12a36b0e512a3f1187d2f32  painel/index.html
+bdf7fbe313375331187458f74ab952cb357f846b925960a0b29679be70fedc38  painel/painel.js
+91c56f7ba7056d308ba272af15ec976e8f989e55530bf606e654157375c39903  painel/portico.svg
+3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0] 3.46.1
+test_arquivos_painel (test_fenix.Interface.test_arquivos_painel) ... ok
+test_controle_de_origem_e_versao (test_fenix.Interface.test_controle_de_origem_e_versao) ... ok
+test_sessao (test_fenix.Interface.test_sessao) ... ok
+test_auditoria_entre_rodadas (test_fenix.Recuperacao.test_auditoria_entre_rodadas) ... ok
+test_aviso_sem_perda (test_fenix.Recuperacao.test_aviso_sem_perda) ... ok
+test_base (test_fenix.Recuperacao.test_base) ... ok
+test_copia_antiga_integra (test_fenix.Recuperacao.test_copia_antiga_integra) ... ok
+test_indisponibilidade_local (test_fenix.Recuperacao.test_indisponibilidade_local) ... ok
+test_manifesto_divergente (test_fenix.Recuperacao.test_manifesto_divergente) ... ok
+test_recuperacao_completa (test_fenix.Recuperacao.test_recuperacao_completa) ... ok
+test_transicoes (test_fenix.Recuperacao.test_transicoes) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.250s
+
+OK
+FENIX_END rc=0
+[    6.698270] reboot: Power down

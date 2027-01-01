@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fênix • Evidência interativa</title>
+<style>
+*{box-sizing:border-box}body{background:#10151c;color:#eef2f4;font:16px/1.55 system-ui;margin:0;padding:5vh 5vw}
+main{max-width:950px;margin:auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header,small,footer{font:600 13px/1.5 monospace;letter-spacing:.07em;color:#ffab73}
+h1{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.055em;line-height:1.1;margin:.55em 0}
+article{display:grid;grid-template-columns:44% 1fr;align-items:center;background:radial-gradient(ellipse at 14% 40%,#2c434b,#16202b 60%);padding:4%;gap:4%;border:1px solid #344553;border-radius:22px}
+svg{width:100%}h2{margin:0;line-height:1.25;font-size:26px}p{color:#c3cdd6}b{color:#71dec5}
+nav{margin:26px 0}button{font:inherit;cursor:pointer;padding:12px 16px;color:inherit;background:#1c2631;border:1px solid #384450;border-radius:10px;flex:1}
+button[aria-pressed=true],#proximo{background:#ff9e61;color:#1c1511;border-color:#ff9e61;font-weight:bold}
+footer{color:#a5bacc}#proximo{flex:none;font-size:14px}
+details{margin:20px 0;color:#b0bfce;font:14px/1.6 monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+summary{cursor:pointer}
+@media(max-width:680px){article{display:block;padding:20px}svg{display:block;max-width:215px;margin:auto}nav{display:grid;grid-template-columns:1fr 1fr}button{padding:9px 6px}footer{font-size:11px}}
+</style>
+<main>
+<header><span>FÊNIX / M32</span><span>REPRODUÇÃO LOCAL</span></header>
+<h1>Um crachá voltou do passado.</h1>
+<p>O crachá F-07 foi revogado às 10h05. Cinco minutos depois, qual backup você usaria para decidir se a porta deve abrir?</p>
+<nav aria-label="Etapas da sessão"><button>01 · Início</button><button>02 · Perda</button><button>03 · Cópia A</button><button>04 · Cópia B</button></nav>
+<article><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 295">
+<defs>
+ <linearGradient id="a" x2="1" y2="1"><stop stop-color="#aab9bc"/><stop offset=".65" stop-color="#57656e"/><stop offset="1" stop-color="#222e3b"/></linearGradient>
+ <linearGradient id="b" x2=".2" y2="1"><stop stop-color="#546270"/><stop offset="1" stop-color="#1c2732"/></linearGradient>
+ <linearGradient id="c"><stop stop-color="#28343c"/><stop offset="1" stop-color="#121b25"/></linearGradient>
+ <pattern id="g" width="72" height="36" patternUnits="userSpaceOnUse"><path d="M0 18 36 0 72 18 36 36Z" stroke="#597381" stroke-width=".6" fill="none" opacity=".42"/></pattern>
+ <g id="gate" stroke-linejoin="round">
+ <path fill="#050b10" opacity=".7" d="M-25 110 25 135 173 61 123 36Z"/>
+ <path fill="url(#b)" stroke="#697783" d="M0 16 38 35V130L0 111Z"/>
+ <path fill="url(#c)" stroke="#495563" d="M38 35 160 -26V69L38 130Z"/>
+ <path fill="url(#a)" stroke="#a9b7ba" d="M0 16 122 -45 160 -26 38 35Z"/>
+ <path d="M5 18 125 -42 153 -28 33 32Z" fill="#1d2b36"/>
+ <path d="M12 17 37 5 59 16 34 28Z" fill="#0b141d" stroke="#778894"/>
+ <path d="m30 15 6-3 7 3-6 3zM9 48l20 10v3L9 51Z" fill="#b3e2dc"/>
+ <path d="M46 39 154 -15M46 116 154 62" stroke="#556878"/>
+ <path d="M6 89l25 13m-25-9 25 13m-25-9 25 13" stroke="#192935" stroke-width="2"/>
+ </g>
+</defs>
+<path d="M0 120 240 0 470 115V290H0Z" fill="url(#g)"/>
+<path d="M35 254 379 82M89 278 431 107" stroke="#bdd8de" opacity=".4" stroke-dasharray="7 8"/>
+<use href="#gate" x="52" y="91"/>
+<path d="M141 78v87l68 34v-87Z" fill="#9ecbde" fill-opacity=".28" stroke="#bae7ea"/>
+<path d="M155 121l41 21m-41-14 41 21m-41-14 41 21" stroke="#dae8e7" opacity=".45"/>
+<path d="M148 250l24-20 12 2 2-7 27 1-21 14 1-7-10 1z" fill="#94aeb7"/>
+<use href="#gate" x="214" y="149"/>
+<path d="M339 113v-52l44-22h54M94 93 55 67H18" stroke="#98a5aa" fill="none"/>
+<g fill="#cddce3" font-family="monospace" font-size="11" letter-spacing="2"><text x="377" y="33">F-07</text><text x="16" y="61">01</text></g>
+<circle cx="339" cy="113" r="3" fill="#ecf9fc"/>
+</svg>
+<section aria-live="polite"><small id="id"></small><h2 id="titulo"></h2><p id="descricao"></p><b id="resposta"></b><p id="validacao"></p></section></article>
+<details><summary>Conferir evento original em JSON</summary><pre id="json"></pre></details>
+<footer><span>SESSÃO SIMULADA · F-07<br>Dados registrados no painel local</span><button id="proximo">Avançar →</button></footer>
+</main>
+<script>
+const trilha=[{"numero": 1, "rodada": 1, "utc": "2026-12-31T21:52:23.472-03:00", "acao": "Cópias A e B criadas", "fase": "inicial", "cenario": null, "eventos": 4, "aviso": "Acesso restrito", "leitura": "Negar", "teste": null}, {"numero": 2, "rodada": 1, "utc": "2026-12-31T21:52:52.702-03:00", "acao": "Último evento ausente", "fase": "incidente", "cenario": "perda", "eventos": 3, "aviso": "Acesso restrito", "leitura": "Permitir", "teste": null}, {"numero": 3, "rodada": 1, "utc": "2026-12-31T21:52:55.437-03:00", "acao": "Cópia A bloqueada", "fase": "incidente", "cenario": "perda", "eventos": 3, "aviso": "Acesso restrito", "leitura": "Permitir", "teste": {"copia": "A", "sha256": true, "atual": false, "duracao_us": 545.3, "decisao": "Permitir", "registros": 3}}, {"numero": 4, "rodada": 1, "utc": "2026-12-31T21:52:58.032-03:00", "acao": "Cópia B aplicada", "fase": "recuperado", "cenario": "perda", "eventos": 4, "aviso": "Acesso restrito", "leitura": "Negar", "teste": {"copia": "B", "sha256": true, "atual": true, "duracao_us": 297.8, "decisao": "Negar", "registros": 4}}];
+const textos=[
+"O leitor conhece os quatro eventos. A última decisão registrada revoga o acesso. A resposta esperada é negar.",
+"O leitor perdeu o evento 004 e voltou a indicar que o crachá tem autorização. O controle mantém a passagem bloqueada.",
+"A cópia A preservou exatamente os três eventos que existiam às 10h00. Seu hash confere. Mesmo assim, ela restauraria uma autorização que já perdeu a validade.",
+"A cópia B inclui a revogação e confere com a referência. O leitor voltou a negar a entrada. Integridade e atualização respondem a perguntas diferentes."
+];
+const botoes=[...document.querySelectorAll("nav button")];
+const ver=id=>document.getElementById(id);
+let atual=0;
+function mostrar(i){
+ atual=i;const p=trilha[i],t=p.teste;
+ botoes.forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+ ver("id").textContent="EVENTO "+p.numero+" / 4  ·  "+p.eventos+" REGISTROS";
+ ver("titulo").textContent=p.acao;
+ ver("descricao").textContent=textos[i];
+ ver("resposta").textContent="Resposta do leitor  ·  "+p.leitura;
+ ver("validacao").textContent=t?"SHA-256 "+(t.sha256?"válido":"inválido")+"  ·  "+(t.atual?"Atualizada":"Desatualizada")+"  ·  "+t.duracao_us.toLocaleString("pt-BR")+" µs":"Aviso  ·  "+p.aviso;
+ ver("json").textContent=JSON.stringify(p,null,2);
+ ver("proximo").textContent=i===3?"Rever ↻":"Avançar →";
+}
+botoes.forEach((b,i)=>b.onclick=()=>mostrar(i));
+ver("proximo").onclick=()=>mostrar((atual+1)%4);
+mostrar(0);
+</script></html>
