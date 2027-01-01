@@ -6,6 +6,14 @@ Um crachá perdeu a autorização às 10h05. Às 10h10, o operador recuperou uma
 
 O experimento compara duas restaurações do mesmo registro de eventos. A catraca é fictícia. Sua única saída é uma palavra no terminal. Não há conexão com portas, contas, equipamentos ou serviços reais.
 
+## Tecnologias usadas
+
+![Debian 13](https://img.shields.io/badge/Debian%2013-A81D33?style=flat-square&logo=debian&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-246145?style=flat-square&logo=gnubash&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-245683?style=flat-square&logo=virtualbox&logoColor=white) ![GNU](https://img.shields.io/badge/GNU-6A3885?style=flat-square&logo=gnu&logoColor=white)
+
+📦 `tar` para backup e restauração · 🔐 `sha256sum` para integridade · 🔍 `diff` e `cmp` para comparação
+
+📋 `awk` e `grep` para conferir eventos · ⏱️ `time` para medir a recuperação
+
 ## O que muda entre as rodadas
 
 | Hora fictícia | Evento | Crachá F-07 | Cópia A | Cópia B |
@@ -49,4 +57,4 @@ Somente dados fictícios, em pastas temporárias separadas no Linux, sem rede, i
 - [Relatório das duas rodadas](evidencias/RESULTADOS.md)
 - [Saída do Linux, versões e hashes dos scripts](evidencias/linux.txt)
 
-O exercício demonstra consequências de uma recuperação desatualizada. Sua aceitação na seletiva depende da organização. Não há conclusão sobre o sistema externo.
+O exercício demonstra consequências de uma recuperação desatualizada.
