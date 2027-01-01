@@ -1,0 +1,62 @@
+FENIX_BEGIN
+Linux 6.12.117+deb13-amd64 x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
+2027-01-01T00:16:56Z
+interfaces:  /sys/class/net/lo
+/bin/awk
+/bin/bash
+/bin/tar
+/bin/sha256sum
+/bin/diff
+/bin/mktemp
+/bin/cp
+/bin/rm
+3bae9da0cbbe94cc1bd5b118d70ab79855e70e79170827c521a4b4282480ef47  fenix.sh
+b9db31b8c432f2f67e1f058a76c3d473ce18560eddb2a4a26295a85530638be3  testes/verificar.sh
+FENIX | Linux 6.12.117+deb13-amd64 | Bash 5.2.37(1)-release | UID 65534
+Referencia independente da restauracao
+id,hora,cracha,evento
+001,09:45,F-07,EMITIDO
+002,09:50,F-07,AUTORIZADO
+003,09:55,F-07,ENTRADA
+004,10:05,F-07,REVOGADO
+
+--- RODADA A ---
+eventos.csv: OK
+tempo_real_s=0.027
+eventos=3 ultimo_id=003
+a051f9e1dcc3757013d8b2c2c9d50c400f14b14e75161c80ece49f6f1cfe8cf6  eventos.csv
+--- restauro-A
++++ referencia
+@@ -2,3 +2,4 @@
+ 001,09:45,F-07,EMITIDO
+ 002,09:50,F-07,AUTORIZADO
+ 003,09:55,F-07,ENTRADA
++004,10:05,F-07,REVOGADO
+diff_rc=1
+copia=A sem_controle=PERMITIR referencia=NEGAR controle=BLOQUEAR_DIVERGENCIA com_controle=NEGAR
+
+--- RODADA B ---
+eventos.csv: OK
+tempo_real_s=0.028
+eventos=4 ultimo_id=004
+62cdaffadf5b9102fad96767962f475d10154e784e88d0c38934acde079f28cf  eventos.csv
+diff_rc=0
+copia=B sem_controle=NEGAR referencia=NEGAR controle=ACEITAR_COPIA com_controle=NEGAR
+
+permissoes_indevidas_sem_controle=1 com_controle=0
+OK 01 | dois manifestos conferem
+OK 02 | contagem sem cabecalho e ultimo ID
+OK 03 | somente A diverge da referencia
+OK 04 | unica diferenca e a revogacao
+OK 05 | A bloqueada apesar do hash valido
+OK 06 | B aceita e cracha negado
+OK 07 | efeito do controle
+OK 08 | tempo nas duas rodadas
+OK 09 | nenhuma autorizacao por padrao
+OK 10 | referencia ausente
+OK 11 | manifesto divergente mesmo com referencia igual
+TOTAL_OK=11
+FENIX_END rc=0
+[    4.403365] reboot: Power down

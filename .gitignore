@@ -1,0 +1,11 @@
+# As cópias e as capturas brutas permanecem no laboratório.
+*.tar
+*.tar.*
+*.csv
+*.sha256
+*.log
+*.png
+*.env
+*.env.*
+/temporario/
+/evidencias/brutas/
